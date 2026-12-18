@@ -13,6 +13,7 @@ preview_urls = false
 # custom_domain = true
 
 [assets]
+binding = "ASSETS"
 not_found_handling = "404-page"
 directory = "./dist"
 html_handling = "auto-trailing-slash"
